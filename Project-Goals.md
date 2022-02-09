@@ -1,4 +1,3 @@
-# Project Goals
 The primary goal is to recreate Redguard as close as possible to the original in a new engine. It will require the player to own either a CD copy or the GOG version of Redguard. Redguard Unity will then import all necessairy assets from that installation. 
 
 Since no code can be salvaged from the original, it will be entirely rewritten and use modern tech in its core, which should result in a few advantages over the old engine:
