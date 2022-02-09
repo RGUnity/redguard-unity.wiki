@@ -1,3 +1,3 @@
-# [Home](Home)
-# [Roadmap](Roadmap)
+# Home
+# Roadmap
 * ## [0.1](0.1)
