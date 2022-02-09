@@ -1,6 +1,6 @@
 # About
 ## [Home](Home)
 ## [Project Goals](Project-Goals)
-## [Github Guide](Github-Guide)
+## [GitHub Guide](GitHub-Guide)
 # Roadmap
 ## [0.1](0.1)
