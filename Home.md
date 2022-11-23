@@ -7,4 +7,4 @@ Despite the similar names, it is made by a different team than Interkarma's Dagg
 
 
 ***
-You can also find us on [Discord](https://discord.gg/w2VANaEbQC), [Twitter](https://twitter.com/RGUnity) and the [UESP](https://en.uesp.net/wiki/Mod:Redguard_Unity)
+You can also find us on [Discord](https://discord.gg/xjCCyqbxkp), [Twitter](https://twitter.com/RGUnity) and the [UESP](https://en.uesp.net/wiki/Mod:Redguard_Unity)
