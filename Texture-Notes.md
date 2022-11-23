@@ -1,0 +1,1 @@
+looks like world.ini specifies palette files based on world maps
