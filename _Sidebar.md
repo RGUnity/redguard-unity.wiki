@@ -4,3 +4,8 @@
 ### [GitHub Guide](GitHub-Guide)
 # Roadmap
 ### [0.1](0.1)
+# Developer Notes
+### [Texture Files Notes](texture-notes)
+### [ROB File notes](rob-file-notes)
+### [CD data](cd-data)
+### [Smacker videos](smacker-videos)
