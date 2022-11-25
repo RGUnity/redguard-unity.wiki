@@ -1,4 +1,4 @@
-### audio data settings
+### Audio data settings
 
 english.rtx - sounds:
 signed 8bit PCM
