@@ -1,3 +1,5 @@
+The .rob files contain 3D meshes of static geometry, such as buildings, plants and props. It acts as a containter format that includes multiple .3d files. There is exactly one rob file for every level in the game.
+
 ### Diema to Thane5 via Discord, 23.3.2021
 
 _It looks to me like it starts with a directory of some sort with a 4 character lump identifier, 4 character size, and 4 character offset from start of file - this would be typical for a game of the era. BSAs feel pretty similar to this just looking at it at a glance._
