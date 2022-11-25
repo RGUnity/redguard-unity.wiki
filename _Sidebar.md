@@ -8,6 +8,7 @@
 # Developer Notes
 ### [Texture Files Notes](texture-notes)
 ### [ROB File notes](rob-file-notes)
+### [RTX File notes](rtx-file-notes)
 ### [Reading CD data](Reading-CD-data)
 ### [Playing Smacker Videos](Playing-Smacker-Videos)
 ### [Render Pipeline](Render-Pipeline)
