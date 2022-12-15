@@ -6,7 +6,7 @@
 # Roadmap
 ### [0.1](0.1)
 # Developer Notes
-### [Texture Files Notes](wiki/texture-notes)
+### [Texture Files Notes](wiki/Texture-Notes)
 ### [ROB File notes](wiki/ROB-file-notes)
 ### [RTX File notes](wiki/rtx-file-notes)
 ### [Reading CD data](wiki/Reading-CD-data)
