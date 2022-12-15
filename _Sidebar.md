@@ -1,7 +1,7 @@
 # About
 ### [Home](Home)
 ### [What is Redguard Unity?](What-is-Redguard-Unity%3F)
-### [Project Goals](Project-Goals)
+### [Project Goals](wiki/Project-Goals)
 ### [GitHub Guide](GitHub-Guide)
 # Roadmap
 ### [0.1](0.1)
