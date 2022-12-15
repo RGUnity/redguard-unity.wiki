@@ -1,6 +1,6 @@
 # About
-### [Home](Home)
-### [What is Redguard Unity?](What-is-Redguard-Unity%3F)
+### [Home](wiki/Home)
+### [What is Redguard Unity?](wiki/What-is-Redguard-Unity%3F)
 ### [Project Goals](wiki/Project-Goals)
 ### [GitHub Guide](GitHub-Guide)
 # Roadmap
