@@ -7,7 +7,7 @@
 ### [0.1](0.1)
 # Developer Notes
 ### [Texture Files Notes](wiki/texture-notes)
-### [ROB File notes](wiki/rob-file-notes)
+### [ROB File notes](wiki/ROB-file-notes)
 ### [RTX File notes](wiki/rtx-file-notes)
 ### [Reading CD data](wiki/Reading-CD-data)
 ### [Playing Smacker Videos](wiki/Playing-Smacker-Videos)
