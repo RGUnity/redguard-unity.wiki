@@ -13,3 +13,4 @@
 ### [Playing Smacker Videos](Playing-Smacker-Videos)
 ### [Render Pipeline](Render-Pipeline)
 ### [Interaction System](Interaction-System)
+### [Inventory System](Inventory-System)
