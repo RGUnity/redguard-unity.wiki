@@ -8,3 +8,5 @@ The Inventory is largely based around Scriptable Objects.
 
 ## PlayerInventoryManager
 All three lists ("Inventory", "Start Inventory", "All Inventory Objects") are referenced on the PlayerInventoryManager.
+
+Because ScriptableObjects dont reset automatically, they are reset to their Start amounts here.
