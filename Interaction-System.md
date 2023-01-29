@@ -1,10 +1,30 @@
-### "Interact" function in Redguard
-- NPCs (Start Conversation)
-- Doors (Load another Scene)
-- Items (Add one specified type of objects to inventory. Depending on type, random amounts)
-- Dead Bodies (Add gold or potions, sometimes special items)
-- Switches (Generic interactions like pulling a lever, opening a chest. Can play a scene animation)
+The base class "interactable" is the parent for all objects that the player can interact with. It contains the Interact() function, that is usually overriden in its children.
 
+Those are:
+### NPC
+
+Characters. Interact() will start talk mode with them
+
+### Item
+
+Pickable objects that are scattered around the island. You can set one item type, and a range for randomized amounts
+
+### Item Dispenser
+
+Adds a random list element to the player inventory. The list contains "presets" for inventory objects (called LootObjects) each with a given amount value.
+
+### Door
+Load a new scene
+
+### Switch
+Does nothing right now, but should work for levers and other generic interactive objects.
+
+
+
+
+***
+
+## Redguard Notes
 
 ### Inventory dependent interactions
 - Scene-interaction items (bloody bandage, keys)
