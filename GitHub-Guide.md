@@ -13,7 +13,7 @@ A visual studio project that lets you convert meshes and textures from Redguard 
 ## Wiki
 This wiki should be a cental hub of information about Redguard Unity. It should contain documentation on the project for users, but also details on the individual components so that other programmers can continue working on them in the future.
 
-### Software versioning
+## Software versioning
 For versioning our builds and releases, we should follow [Godot's versioning system](https://downloads.tuxfamily.org/godotengine/#).
 For us this would mean:
 
