@@ -13,13 +13,11 @@ A visual studio project that lets you convert meshes and textures from Redguard 
 ## Wiki
 This wiki should be a cental hub of information about Redguard Unity. It should contain documentation on the project for users, but also details on the individual components so that other programmers can continue working on them in the future.
 
-## Software versioning
-For versioning our builds and releases, we should follow [Godot's versioning system](https://downloads.tuxfamily.org/godotengine/#).
-For us this would mean:
+## Project versioning
 
-* A random dev build could be named 0.1.0-dev.20230206 (the number is the date in Y/M/D)
-* An alpha release could be named 0.1.0-alpha1
-* A release build could be named 0.1.0
-* A patch to a release build could be named 0.1.1
+- Builds that are meant to be public are shared as a github release.
+- Directly after each release, the version is incremented
+- Test builds are continuously shared via mega.nz
+- After we have ironed out all issues of that version, we create a new github release
 
-Once we have reach feature parity with original Redguar, we would start using the number 1.0.0
+For most of the development, we will stay below v1.0.0 Only when we are approaching feature parity with original Redguard, we would start using the number 1.0.0
