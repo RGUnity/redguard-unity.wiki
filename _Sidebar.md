@@ -4,7 +4,7 @@
 ### [Project Goals](Project-Goals)
 ### [Developer Guide](Developer-Guide)
 # Roadmap
-### [0.1](0.1)
+### [0.3](0.3)
 # Developer Notes
 ### [Texture Files Notes](Texture-Notes)
 ### [ROB File notes](ROB-file-notes)
