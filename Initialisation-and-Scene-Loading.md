@@ -1,5 +1,3 @@
-# Initialisation & Scene Loading 
-
 ## The "Systems" Prefab
 At the heart is a prefab named "Systems", which has all the core classes  of the game. It is stored in the "/Resources" folder, meaning it can be accessed by simply calling `Resources.Load("Systems")`.
 
