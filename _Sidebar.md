@@ -6,6 +6,7 @@
 # Roadmap
 ### [0.3](0.3)
 # Developer Notes
+### [Initialisation and Scene Loading](Initialisation-and-Scene-Loading)
 ### [Texture Files Notes](Texture-Notes)
 ### [ROB File notes](ROB-file-notes)
 ### [RTX File notes](RTX-file-notes)
