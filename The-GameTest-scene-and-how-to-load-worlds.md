@@ -31,13 +31,12 @@ The easiest way to find the spawnpoints is by looking at the map scripts for the
 ```
 So now we know that the tavern exit is spawnpoint #8 in the overworld. Overworld is timeofday here, which maps to 1 for day and 28 for night.
 
-Apart from loading the world, the LoadWorld script can also turn scripting on for objects.
-Not all scripted objects are enabled by default because they would spam the error log with unimplemented functions.
-
-Enabling a script for an object can be done with a line like this:
+LoadWorld can also enable scripting like so:
 ```
 ModelLoader.scriptedObjects[0x82BD9E40].EnableScripting(); // EXTOBSRV
 ```
-The magic hex number there is the object ID. I get this from io_tst/rgmtst/rgmtst.cs where you can fill in the RGM file to read and it will spit out all scripted objects and their IDs. At some point we should make a list with all the objects to make this easier, probably taking this along with https://github.com/RGUnity/redguard-unity/issues/49
+The magic hex number there is the object ID. All objects are listed in Core/WorldLoader.cs (see https://github.com/RGUnity/redguard-unity/commit/b16e146b5a463cca62fe4989cc11a3c14be5c28b).
+Uncommenting the objects in WorldLoader is the preferred method here, it reduces breakages and keeps a neat list.
+
 
 BREAKAGE NOTE: if you try to enable scripting on an object that does not exist, the EnableScripting() line will throw an exception and stop the rest of the script, resulting in weird things if you dont know about this.
